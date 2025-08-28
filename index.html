@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de Colombia</title>
+</head>
+<body>
+  <!-- Título principal de la página -->
+  <h1 style="color: rgb(255, 0, 0);">Mapa de Colombia</h1>
+
+  <section>
+    <!-- Imagen principal del mapa de Colombia con un mapa interactivo -->
+    <img src="images/colombia.png" alt="Mapa de Colombia" usemap="#mapaColombia">
+
+    <!-- Definición del mapa interactivo -->
+    <map name="mapaColombia">
+      
+      <!-- Área clickeable que representa a Santander -->
+      <!-- shape="poly": forma poligonal con coordenadas -->
+      <!-- coords="...": define los puntos exactos en el mapa -->
+      <!-- href="santander.html": redirige a la página de Santander -->
+      <area 
+        shape="poly" 
+        coords="861,312,857,331,853,353,853,378,839,393,826,400,825,415,816,424,822,440,832,438,831,449,841,453,848,459,863,459,872,446,881,435,885,447,884,456,897,443,907,447,914,435,922,432,928,418,923,404,937,415,940,406,941,391,937,400,937,382,910,344,875,341,872,329" 
+        href="santander.html" 
+        alt="Santander">
+
+      <!-- Área clickeable que representa a Antioquia -->
+      <area 
+      shape="poly" 
+      coords="671,284,679,307,670,320,660,325,670,342,689,362,680,377,671,390,668,410,674,432,701,434,711,443,717,456,722,472,751,472,760,466,770,478,782,469,795,462,805,460,811,445,816,431,824,420,824,407,839,398,846,383,847,366,830,384,824,351,813,359,820,332,794,305,772,313,759,332,734,360,690,345,705,304,711,280,702,270,690,267,680,276" 
+      href="antioquia.html"
+      alt="Antioquia">
+
+      <!-- Área clickeable que representa a Cundinamarca -->
+      <area 
+      shape="poly" 
+      coords="817,591,811,557,796,554,805,509,808,463,831,460,831,478,849,482,868,485,878,507,884,517,898,525,908,531,900,553,872,540,866,559,841,568,848,536,841,558" 
+      href="cundinamarca.html" 
+      alt="Cundinamarca">
+        
+    </map>
+  </section>
+</body>
+</html>
